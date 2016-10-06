@@ -14,11 +14,11 @@ def react_render():
         return render_template('index.jinja2')
 ```
 
-3.  Create a React component by copying the example component.  You can do this by running
+3. Create a React component by copying the example component.  You can do this by running
 
     $  cp -r src/js_src/containers/example/  src/js_src/containers/newPage
 
-4.  Add the new component the react router by importing the component and adding to routes in `src/js_src/routes.js`, making the path match the one you added to the server.
+4. Add the new component the react router by importing the component and adding to routes in `src/js_src/routes.js`, making the path match the one you added to the server.
 
 ```javascript
 import React from 'react';
