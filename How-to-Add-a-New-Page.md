@@ -1,5 +1,5 @@
-1. Create a branch off the `development` branch.
-2. Add your route to the bottom `src/server.py`, so that it looks like
+* Create a branch off the `development` branch.
+* Add your route to the bottom `src/server.py`, so that it looks like
 
 ```python
 # render user interfaces in client JS
@@ -13,12 +13,13 @@
 def react_render():
         return render_template('index.jinja2')
 ```
+* Create a React component by copying the example component.  You can do this by running
 
-3. Create a React component by copying the example component.  You can do this by running
+```
+$  cp -r src/js_src/containers/example/  src/js_src/containers/newPage
+```
 
-    $  cp -r src/js_src/containers/example/  src/js_src/containers/newPage
-
-4. Add the new component the react router by importing the component and adding to routes in `src/js_src/routes.js`, making the path match the one you added to the server.
+* Add the new component the react router by importing the component and adding to routes in `src/js_src/routes.js`, making the path match the one you added to the server.
 
 ```javascript
 import React from 'react';
