@@ -3,5 +3,5 @@
 * [How to Add a New Page](https://github.com/alliance-genome/agr_prototype/wiki/How-to-Add-a-New-Page)
 
 ### Detailed Specifications
-* JSON (MODs to AGR)
+* Data Format & JSON (MODs to AGR)
 * ElasticSearch Schema
