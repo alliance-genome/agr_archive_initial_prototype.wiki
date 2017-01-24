@@ -1,4 +1,4 @@
 Work in Progress.
 
-### Validation
+### Validation (for Devs)
 * In Python with [jsonschema](https://pypi.python.org/pypi/jsonschema)?
